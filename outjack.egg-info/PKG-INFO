@@ -4,19 +4,15 @@ Version: 26.dev0
 Summary: JACK and PortAudio integration for Python
 Home-page: https://github.com/combatopera/outjack
 Author: Andrzej Cichocki
-Author-email: 3613868+combatopera@users.noreply.github.com
+Author-email: Andrzej Cichocki <3613868+combatopera@users.noreply.github.com>
+Requires-Python: >=3.11
 Description-Content-Type: text/markdown
 License-File: COPYING
 Requires-Dist: Cython>=3.0.11
 Requires-Dist: numpy>=2.2.6
 Requires-Dist: pyrbo>=5
 Dynamic: author
-Dynamic: author-email
-Dynamic: description
-Dynamic: description-content-type
 Dynamic: home-page
-Dynamic: requires-dist
-Dynamic: summary
 
 # outjack
 JACK and PortAudio integration for Python.
