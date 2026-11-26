@@ -16,6 +16,7 @@
 # along with outjack.  If not, see <http://www.gnu.org/licenses/>.
 
 # cython: language_level=3
+# cython: freethreading_compatible = True
 
 from .portaudio cimport *
 from .ring cimport getaddress, Payload, ring_nframes_t

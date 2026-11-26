@@ -16,6 +16,7 @@
 # along with outjack.  If not, see <http://www.gnu.org/licenses/>.
 
 # cython: language_level=3
+# cython: freethreading_compatible = True
 
 from libc.stdint cimport uintptr_t
 from libc.stdio cimport fprintf, stderr
