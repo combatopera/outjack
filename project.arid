@@ -34,7 +34,7 @@ pypi account = combatopera
 requires +=
     Cython>=$(cython_build_version)
     $(numpy lower_bound)
-    pyrbo>=5
+    pyrbo>=25
 tagline = JACK and PortAudio integration for Python
 years +=
     2017
