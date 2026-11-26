@@ -10,7 +10,7 @@ Description-Content-Type: text/markdown
 License-File: COPYING
 Requires-Dist: Cython>=3.3.2
 Requires-Dist: numpy>=2.2.6
-Requires-Dist: pyrbo>=5
+Requires-Dist: pyrbo>=25
 Dynamic: author
 Dynamic: home-page
 
