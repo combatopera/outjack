@@ -1,10 +1,10 @@
-*.pyc
-/outjack/*.pyxbldc
-/outjack/*.c
-/outjack/*.so
 /build/
 /dist/
-outjack.egg-info/*
-!outjack.egg-info/PKG-INFO
-/setup.py
+/*.egg-info/
+/outjack/*.c
+/outjack/*.pyxbldc
+/outjack/*.so
+__pycache__/
 /pyproject.toml
+/setup.py
+/uv.lock
